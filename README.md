@@ -2,7 +2,7 @@
 
 **A personal home bartender workflow for AI agents.** Get a daily cocktail you can actually make from what you already own, learn from your tastes, and optionally discover the story behind the drink.
 
-[简体中文文档](README.zh-CN.md) · [Skill instructions](SKILL.md) · [State & scenarios](references/state-and-examples.md)
+[简体中文文档](README.zh-CN.md) · [Skill instructions](SKILL.md) · [State & scenarios](references/state-and-examples.md) · [TODO roadmap](TODO.md)
 
 ## What it does
 
@@ -71,6 +71,7 @@ cocktail-recommendation-skill/
 ├── references/
 │   ├── ingredient-taxonomy.md   # Bilingual ingredient groups and recipe roles
 │   └── state-and-examples.md     # Portable state and test scenarios
+├── TODO.md                       # Planned features
 ├── README.md                     # English quick start
 └── README.zh-CN.md               # 中文说明
 ```
