@@ -22,7 +22,7 @@
 4. Choose your language, optional stories, and whether you want a daily reminder (suggested 15:00 local time).
 5. Ask “What cocktail can I make today?” or let your authorized scheduled task run. Give feedback only if you want to.
 
-The skill's core workflow is self-contained in [SKILL.md](SKILL.md). The [reference](references/state-and-examples.md) supplies a portable private-state model and scenario checklist. No backend or API key is required by the skill itself.
+The skill's core workflow is self-contained in [SKILL.md](SKILL.md). The [ingredient taxonomy](references/ingredient-taxonomy.md) guides grouped onboarding and recipe matching. The [reference](references/state-and-examples.md) supplies a portable private-state model and scenario checklist. No backend or API key is required by the skill itself.
 
 ## Installation & compatibility
 
@@ -69,6 +69,7 @@ Your bar, receipts, preferences and tasting log belong in private user-scoped st
 cocktail-recommendation-skill/
 ├── SKILL.md                     # Agent Skills entry point
 ├── references/
+│   ├── ingredient-taxonomy.md   # Bilingual ingredient groups and recipe roles
 │   └── state-and-examples.md     # Portable state and test scenarios
 ├── README.md                     # English quick start
 └── README.zh-CN.md               # 中文说明
