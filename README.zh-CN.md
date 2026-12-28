@@ -2,7 +2,7 @@
 
 **面向个人 AI 助理的家庭调酒工作流。** 根据你真实拥有的酒和材料，每天推荐一杯能在家制作的鸡尾酒，结合反馈逐渐理解你的口味，还可选择了解每杯酒背后的故事。
 
-[English README](README.md) · [Skill 指令](SKILL.md) · [状态与场景示例](references/state-and-examples.md)
+[English README](README.md) · [Skill 指令](SKILL.md) · [状态与场景示例](references/state-and-examples.md) · [TODO 功能路线图](TODO.md)
 
 ## 功能
 
@@ -68,5 +68,6 @@ git clone https://github.com/sziji/cocktail-recommendation-skill.git ~/.claude/s
 - `references/ingredient-taxonomy.md`：[中英文材料分类、分组建库流程和配方角色](references/ingredient-taxonomy.md)。
 - `references/state-and-examples.md`：可选私有状态结构和行为测试场景。
 - `README.md` / `README.zh-CN.md`：双语说明。
+- `TODO.md`：[待新增功能路线图](TODO.md)。
 
 本项目为独立工作流，不代表任何平台的官方集成或背书。
