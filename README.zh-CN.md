@@ -29,6 +29,7 @@
 | 平台 | 使用方式 |
 |---|---|
 | ChatGPT / GPT Dots | 发送仓库链接或上传 `SKILL.md` 与参考文件并要求加载；支持 [Skills](https://help.openai.com/zh-hans-cn/articles/20001066-skills-in-chatgpt) 的账户可上传 Skill 文件夹/ZIP。若需每日推送，明确要求 Dot 建立定时任务，并核实时间和时区。 |
+| Claude Duet（Anthropic） | 在 Duet 私人对话中提供仓库链接或 Skill 文件并要求初始化酒柜；Duet 支持[定时任务](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet)，可授权设置每日推荐并核实创建状态。本 Skill 的原生导入尚未实机验证。 |
 | Claude / Claude Code | 支持 Skill 上传的版本可以导入；Claude Code 将仓库放到 `~/.claude/skills/cocktail-recommendation-skill` 后用 `/cocktail-recommendation-skill` 调用。 |
 | Muse | 如果支持 Skill/Agent 指令，导入 Markdown；否则在私人聊天中上传或粘贴 Skill 指令后手动调用。 |
 | Grokbot / 基于 Grok 的 Agent | 如果支持 Skill/Agent 指令，导入 Markdown；否则上传或粘贴 `SKILL.md` 手动调用。若宿主支持定时任务，可在用户授权后配置。 |
